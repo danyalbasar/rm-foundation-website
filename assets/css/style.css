@@ -446,6 +446,8 @@ body.lb-open{overflow:hidden}
   .process-media{padding:0}
   .process-media img{max-height:340px}
   .process-copy{padding:28px 22px}
+  .process-nav{flex-wrap:nowrap}
+  .process-nav .btn{flex:1;justify-content:center;padding:14px 10px;font-size:.92rem;white-space:nowrap}
   .sector-band-inner{padding:24px 0}
   .sector-band-list{grid-template-columns:repeat(2,1fr)}
   .sector-band-list li:nth-child(odd){border-left:0;padding-left:0}
