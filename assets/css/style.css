@@ -207,7 +207,7 @@ h1,h2,h3{font-family:var(--display);color:var(--ink);line-height:1.08;letter-spa
 .service-media figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(10,27,42,.85);color:#fff;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-align:center;line-height:1.5;padding:9px 12px;border-radius:10px;backdrop-filter:blur(4px)}
 .service-copy{padding:46px}
 .service-kicker{font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--amber-dark);margin-bottom:12px}
-.service-copy h3{font-size:2rem;font-weight:800;margin-bottom:14px}
+.service-copy h3{font-size:2rem;font-weight:800;margin-bottom:14px;color:var(--ink)}
 .service-copy>p{color:var(--muted);max-width:540px}
 .service-list{list-style:none;margin:22px 0 24px;display:grid;gap:11px;max-width:540px}
 .service-list li{display:flex;gap:11px;align-items:flex-start;font-weight:500}
@@ -440,7 +440,7 @@ body.lb-open{overflow:hidden}
   .service-panel{grid-template-columns:1fr}
   .service-media{padding:0}
   .service-media img{height:360px;max-width:78%;margin-inline:auto}
-  .service-media figcaption{left:50%;right:auto;transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px)}
+  .service-media figcaption{position:static;transform:none;width:fit-content;max-width:calc(100% - 32px);margin:12px auto 0}
   .service-copy{padding:28px 22px}
   .process-panel{grid-template-columns:1fr}
   .process-media{padding:0}
